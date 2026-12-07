@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<script>try{if(!localStorage.getItem("vy-intro")&&!sessionStorage.getItem("vy-panel-session"))location.replace("pages/login.html#intro")}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070B12">
+<title>ZYRON GAMING · Tu juego, tu pasión, tu nivel</title>
+<meta name="description" content="Torneos, ranking y comunidad gamer de Cuba. Inscríbete al próximo torneo.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZYRON GAMING">
+<meta property="og:title" content="ZYRON GAMING · Tu juego, tu pasión, tu nivel">
+<meta property="og:description" content="Torneos, ranking y comunidad gamer de Cuba. Inscríbete al próximo torneo.">
+<meta property="og:image" content="https://ZYRONgaming.cu/assets/img/brand/logo.png">
+<meta property="og:url" content="https://ZYRONgaming.cu/">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ZYRON">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="application-name" content="ZYRON">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/premium.css">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="inicio">
+<main>
+  <!-- PORTADA: lo primero que ve la gente -->
+  <section class="hero">
+    <div class="hero-bg" data-slot="hero-fondo"></div>
+    <div class="wrap grid">
+      <div class="hero-copy">
+        <div class="eyebrow">Torneos · Ranking · Comunidad</div>
+        <h1>Compite en los mejores <span class="accent">torneos de Cuba</span></h1>
+        <p>ZYRON organiza torneos de Free Fire, Blood Strike, Call of Duty, Warzone, Fortnite, Mobile Legends y PUBG Mobile. Inscríbete, juega y gana premios.</p>
+        <div class="actions">
+          <a class="btn primary" href="pages/torneos.html">Ver torneos</a>
+          <a class="btn ghost" href="pages/login.html#crear">Crear cuenta gratis</a>
+        </div>
+        <div class="stats three" aria-label="Estado de los torneos">
+          <div><b id="stAbiertos">0</b><span>Torneos<br>realizados</span></div>
+          <div><b id="stCupos">0</b><span>Usuarios<br>registrados</span></div>
+          <div><b id="stJuegos">0</b><span>Equipos<br>creados</span></div>
+        </div>
+      </div>
+      <!-- Imagen principal: cambia el <img> por tu arte (ej. assets/img/hero.png). Solo se ve en pantallas grandes -->
+      <div class="reticle" data-slot="hero">
+        <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+        <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+        <img src="assets/img/brand/logo.png" alt="Emblema Zyron">
+      </div>
+    </div>
+  </section>
+
+  <!-- PRÓXIMO TORNEO (cuenta regresiva) -->
+  <section class="block cd-sec cd-top" id="proximo">
+    <div class="wrap"><div class="cd-card" id="cdCard" hidden></div></div>
+  </section>
+
+  <!-- QUÉ ES ZYRON -->
+  <section class="block alt" id="que-es">
+    <div class="wrap">
+      <div class="eyebrow">Conócenos</div>
+      <h2 class="sec-title">¿Qué es <em>ZYRON GAMING</em>?</h2>
+      <p>Somos una comunidad gamer de Cuba que organiza torneos de videojuegos para teléfono, con premios reales, ranking y transmisiones en vivo.</p>
+      <div class="what">
+        <div class="what-i"><span data-ic="trophy"></span><span><b>Torneos con premios</b><small>Free Fire, Mobile Legends, Call of Duty y más. Te inscribes, juegas y cobras si ganas.</small></span></div>
+        <div class="what-i"><span data-ic="chart"></span><span><b>Ranking oficial</b><small>Cada victoria suma puntos para ti y tu escuadra.</small></span></div>
+        <div class="what-i"><span data-ic="users"></span><span><b>Comunidad</b><small>Encuentra escuadras, suma amigos y sigue las novedades.</small></span></div>
+        <div class="what-i"><span data-ic="bolt"></span><span><b>Servicios para creadores y marcas</b><small>Torneos a medida, servidores, patrocinio y colaboraciones.</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRÓXIMOS TORNEOS -->
+  <section class="block" id="torneos-home">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow">Inscripción abierta</div><h2 class="sec-title">Próximos torneos</h2></div><a class="small-link" href="pages/torneos.html">Ver todos</a></div>
+      <div class="t-mini-grid" id="nextT"></div>
+    </div>
+  </section>
+
+  <!-- NUESTROS SERVICIOS -->
+  <section class="block alt" id="servicios-home">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow">Qué hacemos</div><h2 class="sec-title">Nuestros <em>servicios</em></h2></div><a class="small-link" href="pages/servicios.html">Ver todos</a></div>
+      <div class="srv-grid">
+        <a class="srv" href="pages/servicios.html#servidores"><span class="srv-ic" data-ic="gamepad"></span><span><b>Creación de servidores</b><small>Servidores propios y moderados para tu comunidad.</small></span></a>
+        <a class="srv" href="pages/servicios.html#torneos"><span class="srv-ic" data-ic="calendar"></span><span><b>Torneos personalizados</b><small>Tu torneo a medida: formato, reglas, inscripciones y resultados.</small></span></a>
+        <a class="srv" href="pages/torneos.html"><span class="srv-ic" data-ic="trophy"></span><span><b>Torneos ZYRON</b><small>Nuestros torneos oficiales con premios. Inscríbete y compite.</small></span></a>
+        <a class="srv" href="pages/servicios.html#promociones"><span class="srv-ic" data-ic="bolt"></span><span><b>Promociones</b><small>Ofertas y promociones de ZYRON y de nuestros aliados.</small></span></a>
+        <a class="srv gold" href="#patrocinadores"><span class="srv-ic" data-ic="megaphone"></span><span><b>Patrocinadores</b><small>Las marcas que apoyan a ZYRON y cómo sumarte.</small></span></a>
+        <a class="srv" href="pages/servicios.html#colaboraciones"><span class="srv-ic" data-ic="users"></span><span><b>Colaboraciones</b><small>Creadores, comunidades y marcas que quieren sumar fuerzas.</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTICIAS -->
+  <section class="block" id="noticias">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow">Lo último</div><h2 class="sec-title">Noticias</h2></div><a class="small-link" href="pages/noticias.html">Ver todas</a></div>
+      <div class="n-grid" id="newsHome"></div>
+    </div>
+  </section>
+
+  <!-- CAMPEONES -->
+  <section class="block alt">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow">Campeones</div><h2 class="sec-title">Los últimos <em>en ganar</em></h2></div><a class="small-link" href="pages/ganadores.html">Muro de ganadores</a></div>
+      <div class="champ-list" id="champs"></div>
+    </div>
+  </section>
+
+  <!-- EQUIPOS DESTACADOS -->
+  <section class="block" id="equipos-home">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow">Los mejores</div><h2 class="sec-title">Equipos <em>destacados</em></h2></div><a class="small-link" href="pages/ranking.html">Ver ranking</a></div>
+      <div class="squad-grid" id="topTeams"></div>
+    </div>
+  </section>
+
+  <!-- EL CLUB -->
+  <section class="block alt about" id="club">
+    <div class="wrap">
+      <div class="eyebrow">El club</div>
+      <h2 class="sec-title">De dónde <em>salió ZYRON GAMING</em></h2>
+      <p>ZYRON GAMING es una comunidad y organizadora de torneos, eventos y servidores de videojuegos en Cuba. Fundada por Omar Luis Manzano (HiverGamers) y un equipo de siete personas, nació para que los gamers de teléfono tengan un lugar serio donde competir.</p>
+      <p>Nueva imagen, misma familia. Hoy trabajamos con Free Fire y seguimos creciendo: más juegos, más alianzas y nuevos servicios.</p>
+      <div class="motto">Juntos · <span>somos</span> · más fuertes</div>
+      <div class="socials" id="homeSocials"></div>
+    </div>
+  </section>
+
+  <!-- PATROCINADORES -->
+  <section class="block" id="patrocinadores">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow">Gracias a ellos</div><h2 class="sec-title">Quienes nos <em>patrocinan</em></h2></div><a class="small-link" href="pages/patrocinantes.html">Ver todos</a></div>
+      <div class="sp-home" id="spHome"></div>
+      <div class="sp-cta"><a class="btn primary" href="pages/servicios.html#patrocinio">Quiero patrocinar</a></div>
+    </div>
+  </section>
+
+  <!-- COMUNIDAD -->
+  <section class="block" id="comunidad-home">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow">Únete</div><h2 class="sec-title">Nuestra <em>comunidad</em></h2></div><a class="small-link" href="pages/comunidad.html">Ver todo</a></div>
+      <div class="com-list" id="comHome"></div>
+    </div>
+  </section>
+
+  <!-- LLAMADA FINAL -->
+  <section class="block cta">
+    <div class="wrap">
+      <h2>Tu siguiente nivel<br><span class="accent">empieza aquí</span></h2>
+      <div class="stack">
+        <a class="btn primary" href="pages/login.html#crear">Crear cuenta gratis</a>
+        <a class="btn ghost" href="pages/torneos.html">Ver torneos</a>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/js/core/data.js"></script>
+<script src="assets/js/core/api.js"></script>
+<script src="assets/js/core/app.js"></script>
+<script src="assets/js/core/pagos.js"></script>
+<script src="assets/js/pages/pages.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){document.getElementById("homeSocials").innerHTML=VY.socialLinks();var sp=(VY.sponsors||[]).slice(0,8),h=sp.map(function(x){return '<a class="sp-slot" href="'+VY.esc(x.url||"pages/patrocinantes.html")+'" target="_blank" rel="noopener" aria-label="'+VY.esc(x.name)+'"><img src="'+VY.esc(x.logo)+'" alt="'+VY.esc(x.name)+'"></a>';});while(h.length<4)h.push('<a class="sp-slot empty" href="pages/servicios.html#patrocinio"><span>Tu marca aquí</span></a>');document.getElementById("spHome").innerHTML=h.join("");var C=VY.BRAND.community;document.getElementById("comHome").innerHTML=[["whatsapp","WhatsApp","Grupo y canal",C.whatsappGroup||C.whatsappChannel],["discord","Discord","Voz y equipos",C.discord||VY.BRAND.social.discord]].map(function(x){return '<a class="com-card mini' + (x[3]?"":" off") + '" style="--bc:'+VY.brandColor(x[0])+'" href="'+(x[3]?VY.esc(x[3]):"pages/comunidad.html")+'"'+(x[3]?' target="_blank" rel="noopener"':"")+'><span class="com-ic">'+VY.brandIcon(x[0])+'</span><span class="com-tx"><b>'+x[1]+"</b><small>"+x[2]+"</small></span></a>";}).join("");});</script>
+<script src="assets/js/core/fx.js"></script>
+</body>
+</html>
